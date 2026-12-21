@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aliaftab-codes.github.io/chatlink-studio/sitemap.xml
